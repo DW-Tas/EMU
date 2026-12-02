@@ -20,7 +20,7 @@ Use the [configurator linked here](https://emu.dwtas.net) to select your number 
     - [Part 3: Base Assembly Guide](#part-3-base-assembly-guide)
     - [Part 4: Electronics Assembly Guide](#part-4-electronics-assembly-guide)
     - [Part 5: EMU Sync Assembly images](#part-5-emu-sync-assembly-images)
-    - [Combiner:](#combiner)
+    - [Combiner](#combiner)
   - [Wiring Instructions and Diagrams](#wiring-instructions-and-diagrams)
   - [Wiring key dimensions](#wiring-key-dimensions)
     - [Base wiring dimensions](#base-wiring-dimensions)
@@ -122,20 +122,7 @@ Assembly manuals are gradually becoming available in the [Manuals folder](/Manua
 ## Assembly Videos
 
 ### Part 1: Filamentalist and Stepper Assembly Guide
-[![EMU Filamentalist and Stepper Assembly Guide](https://img.youtube.com/vi/FNcXC9HXUmI/0.jpg)](https://www.youtube.com/watch?v=FNcXC9HXUmI)
-<br/>
-**Errata:**
-1. BMG Gear insertion is not visible in the video. Do this before adding the stepper main body and screwing it on.
-2. Switch sensor screws are M2x10 self-tapping
-3. Filament path - BMG gear alignment step is not shown in the video. Insert some filament through the unit manually, loosen the BMG gear set screw and move it back and forth. Screw down the BMG gear.
-4. For the BMG tensioning arm, the bushing is no longer an option. 
-5. Add a washer to the stepper tensioning arm on both sides of the spring.
-6. Add a washer to the filamentalist tensioning arm on both sides of the spring.
-7. Stepper body screws are all M3x20. Stepper wiring comes out the front, not the rear as shown in the video.
-8. Front ECAS is no longer required
-9. PTFE tube lengths have been updated since the video release. [Use the dedicated cutter STL](https://github.com/DW-Tas/EMU/blob/main/STL/Tools/PTFE%20Cutter%20and%20Length%20Tool.stl) to measure and cut the PTFE tubes.
-10. Front wheels now use a single M3x12 FHCS screw with a square nut placed in the corresponding wheel slot.
-11. Insert the front PTFE tube while assembling the body, not after as shown in the video.
+Video replaced now with [manual](/Manuals).
 
 ### Part 2: Drybox Assembly Guide
 [![EMU Dry Box Assembly Guide](https://img.youtube.com/vi/JZzMyOBCdSM/0.jpg)](https://www.youtube.com/watch?v=JZzMyOBCdSM)
@@ -155,7 +142,7 @@ Assembly manuals are gradually becoming available in the [Manuals folder](/Manua
 2. The board and wago connectors now thread into heatset inserts from the top of the unit.
 
 ### Part 4: Electronics Assembly Guide
-[![EMU Electronics Assembly Guide](https://img.youtube.com/vi/Iang2JYkTh8/0.jpg)](https://www.youtube.com/watch?v=Iang2JYkTh8)
+**Use with caution.** Video illustrates legacy wiring method. Use to get a general ideal of wiring in conjunction with errata below and wiring diagrams. <br/><br/>[![EMU Electronics Assembly Guide](https://img.youtube.com/vi/Iang2JYkTh8/0.jpg)](https://www.youtube.com/watch?v=Iang2JYkTh8)
 <br/>
 
 **Errata:**
@@ -166,6 +153,7 @@ Assembly manuals are gradually becoming available in the [Manuals folder](/Manua
 5. CANbus entry wires (Yellow/Green) are now connected directly to the first lane EBB42/36, omitting the WAGO connectors. Only the power wires and LED signal wire are now connected to the WAGO connectors.
 
 ### Part 5: EMU Sync Assembly images
+Use for dual switch EMU Sync only. PSF sensor has dedicated [manual](/Manuals). 
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/a6ed3cc1-94bc-4ced-ba34-3ada3b6d1ab7" alt="Step 1" title="Step 1" width="260"/></td>
@@ -194,7 +182,7 @@ Assembly manuals are gradually becoming available in the [Manuals folder](/Manua
   </tr>
 </table>
 
-### Combiner:
+### Combiner
 Make sure the PTFE tube is pushed all the way inside the combiner. Not just at the ecas entry!
 
 <img width="717" height="1073" alt="image" src="https://github.com/user-attachments/assets/f6e5625f-79d0-4c14-8d80-2ed4bd63bbb4" />
